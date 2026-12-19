@@ -1,0 +1,13 @@
+# Candidate sources — 2026-12-20
+All URLs are unverified candidates, not confirmed working streams. Public listings are discovery evidence, not proof of access rights. Check provider terms and geographic availability; no DRM bypass or geo-restriction circumvention.
+- Initial eight: prior conversation; see candidates.m3u.
+- NBC News NOW, Sky News: https://gist.github.com/greenfields-63/47648eee6d12acaa2ae5146a10d02b33 (third-party discovery; provider-looking hostnames unverified).
+- Reuters: https://github.com/Free-TV/IPTV/blob/master/lists/usa.md (Rakuten distribution).
+- CGTN Documentary: https://github.com/freetoutv/ (see exact discovery https://gist.github.com/freetoutv/486816b383e88f3ebd23dfd0e48e05de).
+- NatureTime, WildEarth: https://github.com/THEROCKSSS/sorted-iptv/blob/main/playlists/categories/documentary.m3u
+- Documentary+: https://github.com/akiralereal/iptv/blob/main/IPTV-overseas.m3u
+- Arirang: https://github.com/teleonline/listas/blob/main/tv.m3u8
+- CCTV-13: https://github.com/hujingguang/ChinaIPTV/blob/main/cnTV2_GuoNei.m3u8
+- Outstanding: BBC News, CNN, CNBC, CNA, History Hit, Smithsonian, Autentic History, Love Nature, Phoenix and further CCTV/satellite channels. Prefer official free or licensed offerings; do not add unverified pay-TV retransmissions.
+- Chinese candidate discovery: https://github.com/realzza/aptv (review official CDN list manually before adding).
+- Current environment: FFmpeg installed but DNS resolution for bloomberg.com failed; no video decoding results obtained. This is not a channel failure finding.
