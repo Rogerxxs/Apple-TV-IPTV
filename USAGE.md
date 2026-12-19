@@ -1,6 +1,18 @@
 # Apple TV 精品 IPTV
-当前候选来自此前对话，未验证授权与有效性；只使用电视台官方公开或授权的流，无法确认授权时应移除。BBC、CNN、CNBC、NatureTime 等暂未收录可靠来源。仅保留中英文。
-## 家庭网络检测
-安装 Python 3 和 FFmpeg，克隆私人仓库，在家庭电信网络下运行 python check_streams.py。脚本并发检测三个频道，要求实际解码音视频并达到约30秒媒体时长，输出 playlist.m3u 和 test_report.json。该测试不是长期稳定性或画质、首帧延迟的完整验证。不要把云端检测视为家庭网络结果。
-## APTV
-在项目目录执行 python -m http.server 8765 --bind 0.0.0.0，在同一可信家庭局域网中使用 http://电脑局域网IP:8765/playlist.m3u 订阅。建议只在单独存放播放列表的目录启动 HTTP 服务，避免暴露其他文件；不要向公网开放端口。私人 GitHub Raw 地址不适合直接匿名订阅。保持电脑开机。未检测前 playlist.m3u 为空。
+## 当前状态
+17 个中英文候选频道。候选不是已验证订阅；来源与授权限制见 SOURCES.md。仅使用有权访问的公开或授权直播。
+## 一键云端初筛
+打开 GitHub Actions → Test IPTV streams → Run workflow。运行完成后下载 cloud-test-results，包含 playlist.m3u 和 test_report.json。该工作流只手动触发，不自动提交结果，也不设定时任务。云端通过不代表家庭电信网络通过。当前未运行云端检测。
+## 家庭电信网络检测
+在家庭电脑安装 Python 3、FFmpeg（macOS 可用 brew install ffmpeg；Windows 可用 winget install Gyan.FFmpeg），通过 GitHub Desktop 克隆私人仓库或下载 ZIP。终端进入目录后运行：
+```
+python3 check_streams.py
+```
+Windows 可用 python 替代 python3。脚本并发检测三个频道，实际解码约30秒视频和音频，自动生成 playlist.m3u 和 test_report.json。测试不能保证长时间稳定性、画质、首帧延迟或真实语言。
+## APTV 固定订阅
+查找电脑的家庭局域网 IP，替换下面的示例地址，启动仅提供播放列表的 HTTP 服务：
+```
+python3 serve_playlist.py --bind 192.168.1.100
+```
+APTV 添加订阅 http://192.168.1.100:8765/playlist.m3u（替换成电脑实际 IP）。电脑与 Apple TV 必须在同一可信局域网，电脑保持运行，防火墙允许该端口的局域网访问。禁止公网端口映射。此服务不代理视频，仅提供 M3U。
+重新检测后刷新 APTV 即可。可手动将生成的文件提交回私人仓库。私人 GitHub Raw 无法匿名订阅；不要把访问令牌填入公开 URL。
