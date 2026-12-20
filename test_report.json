@@ -1,181 +1,216 @@
 {
-  "tested_at": "2026-12-20T00:05:26Z",
+  "tested_at": "2026-12-20T00:09:13Z",
   "network": "GitHub Actions cloud; not home network",
-  "run_id": 50556915876,
-  "source": "workflow job PASS/FAIL log; full metrics in run artifact",
+  "run_id": 50557137717,
+  "source": "Run 2 job log, restricted to current candidate URLs; full metrics in run artifact",
   "tested": 34,
-  "passed": 9,
-  "failed": 25,
+  "passed": 11,
+  "failed": 23,
+  "included": 11,
   "results": [
     {
       "name": "CCTV-1 综合",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-3 综艺",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-5 体育",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-6 电影",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-7 国防军事",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-9 纪录",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-10 科教",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-11 戏曲",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-12 社会与法",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CCTV-13 新闻",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "浙江卫视",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "湖南卫视",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "东方卫视",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "河北卫视",
       "passed": true,
-      "included_in_current_candidates": true
+      "consecutive_failures": 0,
+      "included": true
     },
     {
       "name": "内蒙古卫视",
       "passed": true,
-      "included_in_current_candidates": true
-    },
-    {
-      "name": "浙江新闻",
-      "passed": false,
-      "included_in_current_candidates": false
-    },
-    {
-      "name": "浙江经济生活",
-      "passed": false,
-      "included_in_current_candidates": false
-    },
-    {
-      "name": "之江纪录",
-      "passed": false,
-      "included_in_current_candidates": false
+      "consecutive_failures": 0,
+      "included": true
     },
     {
       "name": "Bloomberg TV",
       "passed": true,
-      "included_in_current_candidates": true
+      "consecutive_failures": 0,
+      "included": true
     },
     {
       "name": "ABC News Live",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CBS News",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "DW English",
       "passed": true,
-      "included_in_current_candidates": true
+      "consecutive_failures": 0,
+      "included": true
     },
     {
       "name": "France 24 English",
       "passed": true,
-      "included_in_current_candidates": true
+      "consecutive_failures": 0,
+      "included": true
     },
     {
       "name": "NHK World-Japan",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "Al Jazeera English",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CGTN English",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "NBC News NOW",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "Sky News",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "Reuters TV",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "CGTN Documentary",
       "passed": false,
-      "included_in_current_candidates": true
+      "consecutive_failures": 2,
+      "included": false
     },
     {
       "name": "WildEarth",
       "passed": true,
-      "included_in_current_candidates": true
+      "consecutive_failures": 0,
+      "included": true
     },
     {
       "name": "NatureTime",
       "passed": true,
-      "included_in_current_candidates": true
+      "consecutive_failures": 0,
+      "included": true
     },
     {
       "name": "Documentary+",
       "passed": true,
-      "included_in_current_candidates": true
+      "consecutive_failures": 0,
+      "included": true
     },
     {
       "name": "Arirang TV",
       "passed": true,
-      "included_in_current_candidates": true
+      "consecutive_failures": 0,
+      "included": true
+    },
+    {
+      "name": "深圳卫视 4K",
+      "passed": false,
+      "consecutive_failures": 1,
+      "included": false
+    },
+    {
+      "name": "Love Nature 4K",
+      "passed": true,
+      "consecutive_failures": 0,
+      "included": true
+    },
+    {
+      "name": "Bloomberg TV+ UHD",
+      "passed": true,
+      "consecutive_failures": 0,
+      "included": true
     }
   ]
 }
