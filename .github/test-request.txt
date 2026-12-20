@@ -1,1 +1,1 @@
-2026-12-20: verify twice-daily workflow, retention unit tests, and automatic publishing; run 3.
+2026-12-20: test 46 candidate URLs, prioritizing alternative major broadcaster streams after user confirmed CDN access; run 4.
