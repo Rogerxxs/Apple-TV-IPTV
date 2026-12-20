@@ -1,0 +1,1 @@
+2026-12-20: user requested initial cloud playback test of all 34 candidates.
