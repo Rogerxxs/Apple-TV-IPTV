@@ -10,7 +10,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(404)
             return
         try:
-            body=(ROOT/"playlist.m3u").read_bytes()
+            body=(ROOT/"home-results"/"playlist.m3u").read_bytes()
         except OSError:
             self.send_error(503)
             return
