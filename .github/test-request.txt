@@ -1,1 +1,1 @@
-2026-12-20: user requested continued testing after expansion to 42 candidates; run 2.
+2026-12-20: verify twice-daily workflow, retention unit tests, and automatic publishing; run 3.
