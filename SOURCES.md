@@ -22,3 +22,12 @@ All URLs are unverified candidates, not confirmed working streams. Public listin
 - Zhejiang Qianjiang City, Zhejiang Education/Film, Zhejiang Life/Leisure, Love Nature 4K and Bloomberg TV+ UHD: https://raw.githubusercontent.com/realzza/aptv/main/dist/aptv-official.m3u . Public listing identifies broadcaster or FAST distribution; no independent authorization/availability confirmation.
 - CNA official live page: https://www.channelnewsasia.com/watch/cna-livestream-1590771 ; no verified direct HLS included. Prior Mediacorp HLS reported broken at https://github.com/iptv-org/iptv/issues/38549 .
 - APTV operator guidance: https://profile.aptv.app/ ; for China Telecom, ask the local operator for authorized IPTV setup. No guessed multicast addresses or credentials.
+
+## Major broadcaster priority — 2026-12-20
+User confirmed jsDelivr CDN can import APTV playlist; current content is insufficient. Prioritize major national broadcasters; retain no local small stations.
+- ABC News Live (Tubi), CBS News 24/7 (CBS CDN), NBC News NOW (Tubi), Sky News (Sky CDN), NHK World (NHK CDN), Al Jazeera English, Reuters (Xumo), CBC News (Tubi): alternative URLs discovered via https://gist.github.com/siumiu1968/b6f1358a2504d228636149de4ca8d5e0 . Public discovery only; verify access rights and geographic eligibility.
+- CGTN English: https://github.com/winds91/iptv-org/blob/master/streams/cn.m3u ; CCTV-13: https://raw.githubusercontent.com/realzza/aptv/main/dist/aptv-official.m3u .
+- History Hit (Rakuten/Amagi): https://iptvplayerhq.com/ ; CNA (VIDAA/Amagi): https://gist.github.com/rvibek/888d3a4cb7c7ef934f26f1f2037cab4a .
+- BBC official live access: https://help.bbc.com/hc/en-us/articles/42343579768851-Can-I-watch-the-BBC-News-channel-online-via-BBC-com-and-or-BBC-app ; BBC iPlayer and BBC subscription have different regional conditions. Do not add an unverified pay-TV or restricted relay as a substitute.
+- CNN Headlines is a free, distinct service, not the full CNN cable channel: https://cnnpressroom.blogs.cnn.com/2025/08/18/cnns-domestic-fast-channel-cnn-headlines-debuts-new-programming-schedule/amp/ . No verified direct HLS yet. CNA, History Hit and CBC candidates are not proven playable.
+- China mainland coverage remains a priority; no unknown operator gateways, credentials or unauthorized relays added.
