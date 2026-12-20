@@ -1,6 +1,6 @@
 # Apple TV 精品 IPTV
 ## 当前状态
-34 个中英文候选频道。候选不是已验证订阅；来源与授权限制见 SOURCES.md。仅使用有权访问的公开或授权直播。
+42 个中英文候选频道。候选不是已验证订阅；来源与授权限制见 SOURCES.md。仅使用有权访问的公开或授权直播。
 ## 一键云端初筛
 打开 GitHub Actions → Test IPTV streams → Run workflow。运行完成后下载 cloud-test-results，包含 playlist.m3u 和 test_report.json。工作流支持手动触发，以及显式提交 .github/test-request.txt 来请求检测；不自动提交结果、不设定时任务。云端通过不代表家庭电信网络通过，境外失败也不代表家庭网络不可用。大陆候选不因云端失败而删除。
 ## 家庭电信网络检测
