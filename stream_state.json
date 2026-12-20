@@ -1,0 +1,175 @@
+{
+  "network": "cloud",
+  "streams": {
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-1/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-3/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-5/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-6/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-7/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-9/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-10/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-11/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://media.hndyjyfw.gov.cn/live/jz-cctv-12/live.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://event.pull.hebtv.com/live/live101.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://bloomberg.com/media-manifest/streams/us.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://nhkworld.webcdn.stream.ne.jp/www11/nhkworld-tv/global/263941/live_wa_s.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://live-hls-web-aje.getaj.net/AJE/index.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://news.cgtn.com/resource/live/english/cgtn-news.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://stream.nbcnews.com/hls/live/2012111/nbcnews/master.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://skynews-live.skynews.com/hls/live/2000001/skynews/skynews.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://reuters-reutersnow-1-eu.rakuten.wurl.tv/playlist.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8": {
+      "admitted": false,
+      "failures": 2,
+      "last_passed": false
+    },
+    "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8": {
+      "admitted": false,
+      "failures": 1,
+      "last_passed": false
+    },
+    "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    },
+    "https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8": {
+      "admitted": true,
+      "failures": 0,
+      "last_passed": true
+    }
+  }
+}
