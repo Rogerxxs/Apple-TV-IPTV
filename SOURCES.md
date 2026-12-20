@@ -16,3 +16,9 @@ All URLs are unverified candidates, not confirmed working streams. Public listin
 - CCTV-1/3/5/6/7/9/10/11/12: public HLS URLs on media.hndyjyfw.gov.cn listed in https://github.com/AudiHub/WanXiang-Release/blob/main/live-2026-03-19.jsonc ; source list describes low resolution. Government host does not by itself establish viewing rights; use only if permitted. Live identity, quality, accessibility and rights not independently verified.
 - 浙江、湖南、东方、河北、内蒙古卫视及三个浙江地方台: broadcaster CDN candidates from https://raw.githubusercontent.com/realzza/aptv/main/dist/aptv-official.m3u . No independent playback test yet.
 - Remaining CCTV channels and major satellite stations: official live web entry https://tv.cctv.com/live/ and https://www.yangshipin.cn/tv/home . Prefer China Telecom authorized IPTV for household-specific sources; do not include credentials, access tokens or unauthorized relays.
+
+## Additional curated candidates — 2026-12-20
+- Shenzhen Satellite TV 4K, Shandong Qilu: https://www.iptv-free.com/language/chinese ; Shandong News: https://m3u.ibert.me/list/o_s_cn.list.html . Broadcaster CDN links, not independently tested; respect regional restrictions.
+- Zhejiang Qianjiang City, Zhejiang Education/Film, Zhejiang Life/Leisure, Love Nature 4K and Bloomberg TV+ UHD: https://raw.githubusercontent.com/realzza/aptv/main/dist/aptv-official.m3u . Public listing identifies broadcaster or FAST distribution; no independent authorization/availability confirmation.
+- CNA official live page: https://www.channelnewsasia.com/watch/cna-livestream-1590771 ; no verified direct HLS included. Prior Mediacorp HLS reported broken at https://github.com/iptv-org/iptv/issues/38549 .
+- APTV operator guidance: https://profile.aptv.app/ ; for China Telecom, ask the local operator for authorized IPTV setup. No guessed multicast addresses or credentials.
