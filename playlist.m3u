@@ -1,5 +1,5 @@
 #EXTM3U
-# Cloud tested; home network not verified.
+# cloud network test; retained entries may be temporarily failing.
 #EXTINF:-1 group-title="02 省级卫视" tvg-id="河北卫视" tvg-language="zh",河北卫视
 https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 group-title="02 省级卫视" tvg-id="内蒙古卫视" tvg-language="zh",内蒙古卫视
