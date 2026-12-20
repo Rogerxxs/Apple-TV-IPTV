@@ -22,3 +22,19 @@ https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/pl
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8
 #EXTINF:-1 group-title="财经" tvg-id="BloombergTVPlus" tvg-language="en",Bloomberg TV+ UHD
 https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
+#EXTINF:-1 group-title="国际新闻" tvg-id="CBSNews247.us" tvg-language="en",CBS News 24/7（备选）
+https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
+#EXTINF:-1 group-title="国际新闻" tvg-id="SkyNews.uk" tvg-language="en",Sky News（备选）
+https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/17501/sde-fast-skynews/master.m3u8
+#EXTINF:-1 group-title="纪录片与新闻" tvg-id="NHKWorldJapan.jp" tvg-language="en",NHK World-Japan（备选）
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 group-title="国际新闻" tvg-id="AlJazeera.qa" tvg-language="en",Al Jazeera English（备选）
+https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
+#EXTINF:-1 group-title="国际新闻" tvg-id="ReutersTV.us" tvg-language="en",Reuters TV（备选）
+https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
+#EXTINF:-1 group-title="国际新闻" tvg-id="CGTN.cn" tvg-language="en",CGTN English（备选）
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 group-title="纪录片" tvg-id="HistoryHit.uk" tvg-language="en",History Hit（备选）
+https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="国际新闻" tvg-id="CNA.sg" tvg-language="en",CNA（备选）
+https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
