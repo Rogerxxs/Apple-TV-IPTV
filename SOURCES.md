@@ -11,3 +11,8 @@ All URLs are unverified candidates, not confirmed working streams. Public listin
 - Outstanding: BBC News, CNN, CNBC, CNA, History Hit, Smithsonian, Autentic History, Love Nature, Phoenix and further CCTV/satellite channels. Prefer official free or licensed offerings; do not add unverified pay-TV retransmissions.
 - Chinese candidate discovery: https://github.com/realzza/aptv (review official CDN list manually before adding).
 - Current environment: FFmpeg installed but DNS resolution for bloomberg.com failed; no video decoding results obtained. This is not a channel failure finding.
+
+## Mainland expansion — 2026-12-20
+- CCTV-1/3/5/6/7/9/10/11/12: public HLS URLs on media.hndyjyfw.gov.cn listed in https://github.com/AudiHub/WanXiang-Release/blob/main/live-2026-03-19.jsonc ; source list describes low resolution. Government host does not by itself establish viewing rights; use only if permitted. Live identity, quality, accessibility and rights not independently verified.
+- 浙江、湖南、东方、河北、内蒙古卫视及三个浙江地方台: broadcaster CDN candidates from https://raw.githubusercontent.com/realzza/aptv/main/dist/aptv-official.m3u . No independent playback test yet.
+- Remaining CCTV channels and major satellite stations: official live web entry https://tv.cctv.com/live/ and https://www.yangshipin.cn/tv/home . Prefer China Telecom authorized IPTV for household-specific sources; do not include credentials, access tokens or unauthorized relays.
