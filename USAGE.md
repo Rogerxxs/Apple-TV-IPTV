@@ -1,21 +1,31 @@
 # Apple TV 精品 IPTV
-## 当前状态
-34 条中英文候选线路（央视、主流省级卫视及国际品牌；不收录地方小台）。候选不是已验证订阅；来源与授权限制见 SOURCES.md。仅使用有权访问的公开或授权直播。
-## 一键云端初筛
-打开 GitHub Actions → Test IPTV streams → Run workflow。运行完成后下载 cloud-test-results，包含 playlist.m3u 和 test_report.json。工作流支持手动触发，以及显式提交 .github/test-request.txt 来请求检测；不自动提交结果、不设定时任务。云端通过不代表家庭电信网络通过，境外失败也不代表家庭网络不可用。大陆候选不因云端失败而删除。
-## 家庭电信网络检测
-在家庭电脑安装 Python 3、FFmpeg（macOS 可用 brew install ffmpeg；Windows 可用 winget install Gyan.FFmpeg），通过 GitHub Desktop 克隆私人仓库或下载 ZIP。终端进入目录后运行：
+
+## 当前配置
+- 当前候选：34 条中英文线路，央视、主流卫视与国际知名频道；不收录地方小台。
+- 自动检测：每天北京时间/台北时间 06:17、18:17（UTC 22:17、10:17）。GitHub Actions 可能延迟执行。
+- 云端检测要求 FFmpeg 解码视频和音频并取得约 30 秒媒体内容。检测通过不代表家庭网络一定可播放，也不证明直播授权、长期稳定性、画质或语言。
+- 通过检测的线路加入 playlist.m3u；已入选线路连续三次有效检测失败后移出；恢复通过后重新加入。全量失败时暂停累计失败，防止整体网络故障清空频道。被明确删除的候选立即排除。
+- 每次运行自动提交 playlist.m3u、test_report.json、stream_state.json；候选库不会因云端失败被删除。手动触发也支持。
+- 报告中的 included 可能包含暂时检测失败、但尚未达到三次失败阈值的已入选线路。
+
+## APTV 固定订阅
+仓库公开且确认允许公开分享仓库及其历史中的直播链接之后，才可以匿名访问：
+https://raw.githubusercontent.com/Rogerxxs/Apple-TV-IPTV/main/playlist.m3u
+
+在 APTV 添加网络订阅，填写此地址并刷新。私人仓库无法匿名订阅；不要把访问令牌放入 URL。中国电信网络也可能无法访问 GitHub Raw 或部分直播服务器。
+只使用有权访问的公开或授权直播；公开分享前审查候选源和 Git 历史，移除不宜公开的链接（若需清理历史，应另行审查并征得同意）。
+
+## 家庭电信网络检测（可选）
+安装 Python 3、FFmpeg，克隆或下载仓库。进入项目目录：
 ```
 python3 check_streams.py
 ```
-Windows 可用 python 替代 python3。脚本并发检测三个频道，实际解码约30秒视频和音频，自动生成 playlist.m3u 和 test_report.json。测试不能保证长时间稳定性、画质、首帧延迟或真实语言。
-## APTV 固定订阅
-查找电脑的家庭局域网 IP，替换下面的示例地址，启动仅提供播放列表的 HTTP 服务：
+Windows 可用 python 替代 python3。家庭检测结果保存在 home-results/，与云端结果分开，不提交至仓库。
+局域网订阅可在电脑上启动：
 ```
 python3 serve_playlist.py --bind 192.168.1.100
 ```
-APTV 添加订阅 http://192.168.1.100:8765/playlist.m3u（替换成电脑实际 IP）。电脑与 Apple TV 必须在同一可信局域网，电脑保持运行，防火墙允许该端口的局域网访问。禁止公网端口映射。此服务不代理视频，仅提供 M3U。
-重新检测后刷新 APTV 即可。可手动将生成的文件提交回私人仓库。私人 GitHub Raw 无法匿名订阅；不要把访问令牌填入公开 URL。
+将示例 IP 换成电脑实际局域网 IP，在 APTV 添加 http://192.168.1.100:8765/playlist.m3u 。电脑和 Apple TV 必须在同一可信局域网；电脑保持运行，允许局域网端口访问，不做公网端口映射。此服务只提供列表，不代理视频。
 
-## 频道取舍
-不收录地方地面频道、城市台及省级非卫视小台。优先央视和主流卫视，国际频道仅保留中英文优质品牌。旧版检测产物可能包含已排除频道，不能直接作为新版订阅；需按当前候选库重新检测或过滤。
+## 检测记录
+GitHub Actions → Test IPTV streams。每次运行可下载 cloud-test-results，也可在仓库查看最新报告。自动提交如遇并发修改将失败，不强制覆盖。
