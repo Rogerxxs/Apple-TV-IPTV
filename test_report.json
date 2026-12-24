@@ -1,5 +1,5 @@
 {
-  "tested_at": "2026-12-24T02:45:48.825258+00:00",
+  "tested_at": "2026-12-24T17:22:39.894821+00:00",
   "network": "cloud",
   "tested": 46,
   "passed": 19,
@@ -15,8 +15,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.81,
-      "consecutive_failures": 12,
+      "seconds": 0.99,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -26,8 +26,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.81,
-      "consecutive_failures": 12,
+      "seconds": 0.98,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -37,8 +37,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.81,
-      "consecutive_failures": 12,
+      "seconds": 0.99,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -48,8 +48,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.11,
-      "consecutive_failures": 12,
+      "seconds": 0.77,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -59,8 +59,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.11,
-      "consecutive_failures": 12,
+      "seconds": 0.73,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -70,8 +70,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.05,
-      "consecutive_failures": 12,
+      "seconds": 0.74,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -81,8 +81,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.05,
-      "consecutive_failures": 12,
+      "seconds": 0.69,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -92,8 +92,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.33,
-      "consecutive_failures": 12,
+      "seconds": 0.82,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -103,8 +103,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.27,
-      "consecutive_failures": 12,
+      "seconds": 0.8,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -114,8 +114,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 0.34,
-      "consecutive_failures": 12,
+      "seconds": 0.43,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -126,7 +126,7 @@
       "decoded_seconds": 0,
       "error": "timeout",
       "seconds": 75.01,
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -136,8 +136,8 @@
       "frames": 148,
       "decoded_seconds": 5.96,
       "error": "decode_or_network_failure",
-      "seconds": 2.11,
-      "consecutive_failures": 12,
+      "seconds": 3.52,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -148,16 +148,16 @@
       "decoded_seconds": 0,
       "error": "timeout",
       "seconds": 75.01,
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "included": false
     },
     {
       "meta": "#EXTINF:-1 group-title=\"02 省级卫视\" tvg-id=\"河北卫视\" tvg-language=\"zh\",河北卫视",
       "url": "https://event.pull.hebtv.com/live/live101.m3u8",
       "passed": true,
-      "frames": 565,
+      "frames": 746,
       "decoded_seconds": 30.0,
-      "seconds": 24.6,
+      "seconds": 26.99,
       "consecutive_failures": 0,
       "included": true
     },
@@ -167,7 +167,7 @@
       "passed": true,
       "frames": 748,
       "decoded_seconds": 30.0,
-      "seconds": 21.91,
+      "seconds": 23.13,
       "consecutive_failures": 0,
       "included": true
     },
@@ -175,9 +175,9 @@
       "meta": "#EXTINF:-1 group-title=\"财经\" tvg-language=\"en\",Bloomberg TV",
       "url": "https://bloomberg.com/media-manifest/streams/us.m3u8",
       "passed": true,
-      "frames": 895,
+      "frames": 894,
       "decoded_seconds": 30.0,
-      "seconds": 10.71,
+      "seconds": 10.87,
       "consecutive_failures": 0,
       "included": true
     },
@@ -188,8 +188,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 3.91,
-      "consecutive_failures": 12,
+      "seconds": 3.09,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -199,8 +199,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 400",
-      "seconds": 0.22,
-      "consecutive_failures": 12,
+      "seconds": 0.28,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -209,7 +209,7 @@
       "passed": true,
       "frames": 1500,
       "decoded_seconds": 30.0,
-      "seconds": 19.9,
+      "seconds": 18.86,
       "consecutive_failures": 0,
       "included": true
     },
@@ -218,8 +218,8 @@
       "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
       "passed": true,
       "frames": 750,
-      "decoded_seconds": 30.004,
-      "seconds": 11.89,
+      "decoded_seconds": 30.0,
+      "seconds": 10.54,
       "consecutive_failures": 0,
       "included": true
     },
@@ -230,8 +230,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 404",
-      "seconds": 1.92,
-      "consecutive_failures": 12,
+      "seconds": 1.8,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -241,8 +241,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.15,
-      "consecutive_failures": 12,
+      "seconds": 0.13,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -252,8 +252,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.7,
-      "consecutive_failures": 12,
+      "seconds": 0.9,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -263,8 +263,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.33,
-      "consecutive_failures": 12,
+      "seconds": 0.28,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -274,8 +274,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.07,
-      "consecutive_failures": 12,
+      "seconds": 0.11,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -285,8 +285,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.15,
-      "consecutive_failures": 12,
+      "seconds": 0.11,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -296,8 +296,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.48,
-      "consecutive_failures": 12,
+      "seconds": 0.4,
+      "consecutive_failures": 13,
       "included": false
     },
     {
@@ -305,8 +305,8 @@
       "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.000667,
-      "seconds": 18.65,
+      "decoded_seconds": 30.012,
+      "seconds": 19.02,
       "consecutive_failures": 0,
       "included": true
     },
@@ -316,7 +316,7 @@
       "passed": true,
       "frames": 750,
       "decoded_seconds": 30.0,
-      "seconds": 19.05,
+      "seconds": 20.01,
       "consecutive_failures": 0,
       "included": true
     },
@@ -325,8 +325,8 @@
       "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.006667,
-      "seconds": 16.86,
+      "decoded_seconds": 30.013333,
+      "seconds": 18.75,
       "consecutive_failures": 0,
       "included": true
     },
@@ -334,9 +334,9 @@
       "meta": "#EXTINF:-1 group-title=\"国际新闻\" tvg-language=\"en\",Arirang TV",
       "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "passed": true,
-      "frames": 719,
+      "frames": 599,
       "decoded_seconds": 30.0,
-      "seconds": 30.28,
+      "seconds": 32.78,
       "consecutive_failures": 0,
       "included": true
     },
@@ -347,8 +347,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.98,
-      "consecutive_failures": 11,
+      "seconds": 1.32,
+      "consecutive_failures": 12,
       "included": false
     },
     {
@@ -356,8 +356,8 @@
       "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.0,
-      "seconds": 23.46,
+      "decoded_seconds": 30.011333,
+      "seconds": 20.84,
       "consecutive_failures": 0,
       "included": true
     },
@@ -367,7 +367,7 @@
       "passed": true,
       "frames": 1792,
       "decoded_seconds": 30.0,
-      "seconds": 25.42,
+      "seconds": 21.85,
       "consecutive_failures": 0,
       "included": true
     },
@@ -378,8 +378,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 404",
-      "seconds": 0.61,
-      "consecutive_failures": 9,
+      "seconds": 0.26,
+      "consecutive_failures": 10,
       "included": false
     },
     {
@@ -387,8 +387,8 @@
       "url": "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.004667,
-      "seconds": 19.15,
+      "decoded_seconds": 30.011333,
+      "seconds": 17.94,
       "consecutive_failures": 0,
       "included": true
     },
@@ -399,8 +399,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 404",
-      "seconds": 0.24,
-      "consecutive_failures": 9,
+      "seconds": 0.12,
+      "consecutive_failures": 10,
       "included": false
     },
     {
@@ -409,7 +409,7 @@
       "passed": true,
       "frames": 750,
       "decoded_seconds": 30.0,
-      "seconds": 10.96,
+      "seconds": 22.32,
       "consecutive_failures": 0,
       "included": true
     },
@@ -418,8 +418,8 @@
       "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.018,
-      "seconds": 22.63,
+      "decoded_seconds": 30.003333,
+      "seconds": 21.45,
       "consecutive_failures": 0,
       "included": true
     },
@@ -428,8 +428,8 @@
       "url": "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8",
       "passed": true,
       "frames": 750,
-      "decoded_seconds": 30.0,
-      "seconds": 19.95,
+      "decoded_seconds": 30.004917,
+      "seconds": 24.52,
       "consecutive_failures": 0,
       "included": true
     },
@@ -438,8 +438,8 @@
       "url": "https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.006,
-      "seconds": 18.91,
+      "decoded_seconds": 30.012667,
+      "seconds": 19.04,
       "consecutive_failures": 0,
       "included": true
     },
@@ -449,7 +449,7 @@
       "passed": true,
       "frames": 750,
       "decoded_seconds": 30.0,
-      "seconds": 22.17,
+      "seconds": 22.92,
       "consecutive_failures": 0,
       "included": true
     },
@@ -461,7 +461,7 @@
       "decoded_seconds": 0,
       "error": "timeout",
       "seconds": 75.01,
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "included": false
     },
     {
@@ -470,7 +470,7 @@
       "passed": true,
       "frames": 750,
       "decoded_seconds": 30.0,
-      "seconds": 18.64,
+      "seconds": 18.94,
       "consecutive_failures": 0,
       "included": true
     },
@@ -481,8 +481,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 404",
-      "seconds": 0.2,
-      "consecutive_failures": 9,
+      "seconds": 0.11,
+      "consecutive_failures": 10,
       "included": false
     },
     {
@@ -490,8 +490,8 @@
       "url": "https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.001333,
-      "seconds": 19.07,
+      "decoded_seconds": 30.002667,
+      "seconds": 19.44,
       "consecutive_failures": 0,
       "included": true
     }
