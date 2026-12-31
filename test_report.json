@@ -1,9 +1,9 @@
 {
-  "tested_at": "2026-12-30T22:19:19.179340+00:00",
+  "tested_at": "2026-12-31T02:51:09.423738+00:00",
   "network": "cloud",
   "tested": 46,
-  "passed": 18,
-  "failed": 28,
+  "passed": 19,
+  "failed": 27,
   "included": 19,
   "outage_guard": false,
   "note": "Cloud results do not establish home accessibility or licensing.",
@@ -15,8 +15,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.61,
-      "consecutive_failures": 25,
+      "seconds": 1.09,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -26,8 +26,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.61,
-      "consecutive_failures": 25,
+      "seconds": 1.09,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -37,8 +37,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.61,
-      "consecutive_failures": 25,
+      "seconds": 1.09,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -48,8 +48,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 0.97,
-      "consecutive_failures": 25,
+      "seconds": 0.91,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -59,8 +59,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.16,
-      "consecutive_failures": 25,
+      "seconds": 0.9,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -70,8 +70,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 0.82,
-      "consecutive_failures": 25,
+      "seconds": 0.9,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -81,8 +81,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 0.99,
-      "consecutive_failures": 25,
+      "seconds": 0.85,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -92,8 +92,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 0.82,
-      "consecutive_failures": 25,
+      "seconds": 0.93,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -103,8 +103,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.04,
-      "consecutive_failures": 25,
+      "seconds": 0.93,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -114,8 +114,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 0.58,
-      "consecutive_failures": 25,
+      "seconds": 0.41,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -126,7 +126,7 @@
       "decoded_seconds": 0,
       "error": "timeout",
       "seconds": 75.01,
-      "consecutive_failures": 25,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -136,8 +136,8 @@
       "frames": 148,
       "decoded_seconds": 5.96,
       "error": "decode_or_network_failure",
-      "seconds": 1.69,
-      "consecutive_failures": 25,
+      "seconds": 1.91,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -145,10 +145,10 @@
       "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
       "passed": false,
       "frames": 0,
-      "decoded_seconds": 0,
-      "error": "timeout",
-      "seconds": 75.01,
-      "consecutive_failures": 25,
+      "decoded_seconds": 0.0,
+      "error": "decode_or_network_failure",
+      "seconds": 15.53,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -157,7 +157,7 @@
       "passed": true,
       "frames": 746,
       "decoded_seconds": 30.0,
-      "seconds": 21.18,
+      "seconds": 22.17,
       "consecutive_failures": 0,
       "included": true
     },
@@ -167,7 +167,7 @@
       "passed": true,
       "frames": 748,
       "decoded_seconds": 30.0,
-      "seconds": 28.77,
+      "seconds": 24.68,
       "consecutive_failures": 0,
       "included": true
     },
@@ -177,7 +177,7 @@
       "passed": true,
       "frames": 895,
       "decoded_seconds": 30.0,
-      "seconds": 10.46,
+      "seconds": 18.31,
       "consecutive_failures": 0,
       "included": true
     },
@@ -188,8 +188,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 3.03,
-      "consecutive_failures": 25,
+      "seconds": 4.18,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -199,8 +199,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 400",
-      "seconds": 0.17,
-      "consecutive_failures": 25,
+      "seconds": 0.33,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -209,19 +209,18 @@
       "passed": true,
       "frames": 1500,
       "decoded_seconds": 30.0,
-      "seconds": 20.56,
+      "seconds": 20.12,
       "consecutive_failures": 0,
       "included": true
     },
     {
       "meta": "#EXTINF:-1 group-title=\"国际新闻\" tvg-language=\"en\",France 24 English",
       "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
-      "passed": false,
-      "frames": 748,
-      "decoded_seconds": 29.92,
-      "error": "decode_or_network_failure",
-      "seconds": 10.89,
-      "consecutive_failures": 1,
+      "passed": true,
+      "frames": 750,
+      "decoded_seconds": 30.0,
+      "seconds": 12.63,
+      "consecutive_failures": 0,
       "included": true
     },
     {
@@ -231,8 +230,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 404",
-      "seconds": 1.49,
-      "consecutive_failures": 25,
+      "seconds": 1.88,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -242,8 +241,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.07,
-      "consecutive_failures": 25,
+      "seconds": 0.13,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -253,8 +252,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.63,
-      "consecutive_failures": 25,
+      "seconds": 0.56,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -264,8 +263,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.03,
-      "consecutive_failures": 25,
+      "seconds": 0.11,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -275,8 +274,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.06,
-      "consecutive_failures": 25,
+      "seconds": 0.22,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -286,8 +285,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.02,
-      "consecutive_failures": 25,
+      "seconds": 0.13,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -297,8 +296,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "decode_or_network_failure",
-      "seconds": 0.5,
-      "consecutive_failures": 25,
+      "seconds": 0.58,
+      "consecutive_failures": 26,
       "included": false
     },
     {
@@ -306,8 +305,8 @@
       "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.000667,
-      "seconds": 22.42,
+      "decoded_seconds": 30.014667,
+      "seconds": 18.94,
       "consecutive_failures": 0,
       "included": true
     },
@@ -316,8 +315,8 @@
       "url": "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8",
       "passed": true,
       "frames": 750,
-      "decoded_seconds": 30.009333,
-      "seconds": 19.84,
+      "decoded_seconds": 30.0,
+      "seconds": 19.85,
       "consecutive_failures": 0,
       "included": true
     },
@@ -326,8 +325,8 @@
       "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.003333,
-      "seconds": 18.93,
+      "decoded_seconds": 30.006,
+      "seconds": 18.71,
       "consecutive_failures": 0,
       "included": true
     },
@@ -335,9 +334,9 @@
       "meta": "#EXTINF:-1 group-title=\"国际新闻\" tvg-language=\"en\",Arirang TV",
       "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "passed": true,
-      "frames": 540,
-      "decoded_seconds": 30.010907,
-      "seconds": 29.11,
+      "frames": 539,
+      "decoded_seconds": 30.0,
+      "seconds": 29.0,
       "consecutive_failures": 0,
       "included": true
     },
@@ -348,8 +347,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 403",
-      "seconds": 1.56,
-      "consecutive_failures": 24,
+      "seconds": 1.28,
+      "consecutive_failures": 25,
       "included": false
     },
     {
@@ -357,8 +356,8 @@
       "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.012667,
-      "seconds": 19.63,
+      "decoded_seconds": 30.005333,
+      "seconds": 19.61,
       "consecutive_failures": 0,
       "included": true
     },
@@ -366,9 +365,9 @@
       "meta": "#EXTINF:-1 group-title=\"财经\" tvg-id=\"BloombergTVPlus\" tvg-language=\"en\",Bloomberg TV+ UHD",
       "url": "https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8",
       "passed": true,
-      "frames": 1792,
-      "decoded_seconds": 30.0,
-      "seconds": 21.83,
+      "frames": 1793,
+      "decoded_seconds": 30.013317,
+      "seconds": 22.63,
       "consecutive_failures": 0,
       "included": true
     },
@@ -379,8 +378,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 404",
-      "seconds": 0.13,
-      "consecutive_failures": 22,
+      "seconds": 0.35,
+      "consecutive_failures": 23,
       "included": false
     },
     {
@@ -388,8 +387,8 @@
       "url": "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.001667,
-      "seconds": 23.1,
+      "decoded_seconds": 30.005333,
+      "seconds": 19.14,
       "consecutive_failures": 0,
       "included": true
     },
@@ -400,8 +399,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 404",
-      "seconds": 0.09,
-      "consecutive_failures": 22,
+      "seconds": 0.11,
+      "consecutive_failures": 23,
       "included": false
     },
     {
@@ -410,7 +409,7 @@
       "passed": true,
       "frames": 750,
       "decoded_seconds": 30.0,
-      "seconds": 10.93,
+      "seconds": 21.29,
       "consecutive_failures": 0,
       "included": true
     },
@@ -419,8 +418,8 @@
       "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.004667,
-      "seconds": 20.64,
+      "decoded_seconds": 30.007333,
+      "seconds": 20.7,
       "consecutive_failures": 0,
       "included": true
     },
@@ -429,8 +428,8 @@
       "url": "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8",
       "passed": true,
       "frames": 750,
-      "decoded_seconds": 30.01025,
-      "seconds": 21.99,
+      "decoded_seconds": 30.0,
+      "seconds": 23.12,
       "consecutive_failures": 0,
       "included": true
     },
@@ -439,8 +438,8 @@
       "url": "https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.002667,
-      "seconds": 19.06,
+      "decoded_seconds": 30.000667,
+      "seconds": 19.29,
       "consecutive_failures": 0,
       "included": true
     },
@@ -450,7 +449,7 @@
       "passed": true,
       "frames": 750,
       "decoded_seconds": 30.0,
-      "seconds": 22.48,
+      "seconds": 22.62,
       "consecutive_failures": 0,
       "included": true
     },
@@ -462,7 +461,7 @@
       "decoded_seconds": 0,
       "error": "timeout",
       "seconds": 75.01,
-      "consecutive_failures": 22,
+      "consecutive_failures": 23,
       "included": false
     },
     {
@@ -471,7 +470,7 @@
       "passed": true,
       "frames": 750,
       "decoded_seconds": 30.0,
-      "seconds": 18.87,
+      "seconds": 18.84,
       "consecutive_failures": 0,
       "included": true
     },
@@ -482,8 +481,8 @@
       "frames": 0,
       "decoded_seconds": 0.0,
       "error": "HTTP 404",
-      "seconds": 0.1,
-      "consecutive_failures": 22,
+      "seconds": 0.09,
+      "consecutive_failures": 23,
       "included": false
     },
     {
@@ -491,8 +490,8 @@
       "url": "https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8",
       "passed": true,
       "frames": 900,
-      "decoded_seconds": 30.004,
-      "seconds": 18.71,
+      "decoded_seconds": 30.006667,
+      "seconds": 19.65,
       "consecutive_failures": 0,
       "included": true
     }
